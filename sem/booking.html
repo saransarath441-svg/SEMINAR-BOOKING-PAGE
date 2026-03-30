@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Seat Selection</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+<h1>Select Your Seat</h1>
+
+<div class="seating-chart">
+<div class="row">
+<h3>Row A</h3>
+<button onclick="selectSeat('A1')">🪑 A1</button>
+<button onclick="selectSeat('A2')">🪑 A2</button>
+<button onclick="selectSeat('A3')">🪑 A3</button>
+<button onclick="selectSeat('A4')">🪑 A4</button>
+<button onclick="selectSeat('A5')">🪑 A5</button>
+</div>
+<div class="row">
+<h3>Row B</h3>
+<button onclick="selectSeat('B1')">🪑 B1</button>
+<button onclick="selectSeat('B2')">🪑 B2</button>
+<button onclick="selectSeat('B3')">🪑 B3</button>
+<button onclick="selectSeat('B4')">🪑 B4</button>
+<button onclick="selectSeat('B5')">🪑 B5</button>
+</div>
+<div class="row">
+<h3>Row C</h3>
+<button onclick="selectSeat('C1')">🪑 C1</button>
+<button onclick="selectSeat('C2')">🪑 C2</button>
+<button onclick="selectSeat('C3')">🪑 C3</button>
+<button onclick="selectSeat('C4')">🪑 C4</button>
+<button onclick="selectSeat('C5')">🪑 C5</button>
+</div>
+</div>
+
+<div id="selected-seats" style="margin-top: 20px; color: white;">Selected Seats: None</div>
+
+<button onclick="goToPayment()" style="margin-top: 20px;">Proceed</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

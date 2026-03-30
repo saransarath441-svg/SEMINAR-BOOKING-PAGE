@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Payment</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+<h2 class="receipt-title">Payment Method</h2>
+
+<select id="payment">
+<option>UPI</option>
+<option>Credit Card</option>
+<option>Debit Card</option>
+</select>
+
+<select id="amount">
+<option value="1500">₹1500</option>
+<option value="2000">₹2000</option>
+<option value="5000">₹5000</option>
+<option value="10000">₹10000</option>
+</select>
+
+<div id="paymentFields">
+<div id="upiFields" style="display:none;">
+<input id="upiTxnId" placeholder="Transaction ID" maxlength="20">
+</div>
+<div id="cardFields" style="display:none;">
+<input id="cardHolder" placeholder="Card Holder Name" maxlength="50">
+<input id="bankName" placeholder="Bank Name" maxlength="50">
+<input id="accountNumber" placeholder="Account Number" maxlength="20">
+</div>
+</div>
+
+<button onclick="makePayment()">Pay</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Events</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+<h2 class="receipt-title">Select Event</h2>
+
+<div class="events-container">
+<div class="event-card">
+<h3>💻 Technical Webinars</h3>
+<p><strong>Topics:</strong></p>
+<select id="techTopic">
+<option>Introduction to AI & Machine Learning</option>
+<option>Data Science Basics</option>
+<option>Cloud Computing (AWS / Azure)</option>
+<option>Cyber Security Awareness</option>
+<option>Web Development Trends</option>
+<option>Mobile App Development</option>
+</select>
+<button onclick="selectEvent('Technical Webinars', 'techTopic')">Select Technical Webinars</button>
+</div>
+
+<div class="event-card">
+<h3>🛠 Hands-on Workshops</h3>
+<p><strong>Topics:</strong></p>
+<select id="workshopTopic">
+<option>Full Stack Development Workshop</option>
+<option>UI/UX Design Workshop</option>
+<option>Python Programming Bootcamp</option>
+<option>Java & Spring Boot Workshop</option>
+<option>Project Building Workshop</option>
+<option>Git & GitHub Practical Session</option>
+</select>
+<button onclick="selectEvent('Hands-on Workshops', 'workshopTopic')">Select Hands-on Workshops</button>
+</div>
+
+<div class="event-card">
+<h3>🚀 Career Development Events</h3>
+<p><strong>Topics:</strong></p>
+<select id="careerTopic">
+<option>Resume Building Session</option>
+<option>Interview Preparation</option>
+<option>Career Guidance Seminar</option>
+<option>How to Crack IT Jobs</option>
+<option>Freelancing & Remote Jobs</option>
+</select>
+<button onclick="selectEvent('Career Development Events', 'careerTopic')">Select Career Development Events</button>
+</div>
+
+<div class="event-card">
+<h3>💼 Business & Startup Seminars</h3>
+<p><strong>Topics:</strong></p>
+<select id="businessTopic">
+<option>Entrepreneurship Basics</option>
+<option>Startup Funding & Pitching</option>
+<option>Digital Marketing Strategies</option>
+<option>E-commerce Business Setup</option>
+<option>Personal Branding</option>
+</select>
+<button onclick="selectEvent('Business & Startup Seminars', 'businessTopic')">Select Business & Startup Seminars</button>
+</div>
+
+<div class="event-card">
+<h3>🌐 Soft Skills & Personality Development</h3>
+<p><strong>Topics:</strong></p>
+<select id="softSkillsTopic">
+<option>Communication Skills</option>
+<option>Public Speaking</option>
+<option>Leadership Skills</option>
+<option>Time Management</option>
+<option>Teamwork & Collaboration</option>
+</select>
+<button onclick="selectEvent('Soft Skills & Personality Development', 'softSkillsTopic')">Select Soft Skills & Personality Development</button>
+</div>
+
+<div class="event-card">
+<h3>🔬 Emerging Technology Events</h3>
+<p><strong>Topics:</strong></p>
+<select id="emergingTechTopic">
+<option>Artificial Intelligence Trends</option>
+<option>Blockchain Technology</option>
+<option>Internet of Things (IoT)</option>
+<option>AR/VR Technologies</option>
+<option>Robotics & Automation</option>
+</select>
+<button onclick="selectEvent('Emerging Technology Events', 'emergingTechTopic')">Select Emerging Technology Events</button>
+</div>
+
+<div class="event-card">
+<h3>🎓 Academic & Research Seminars</h3>
+<p><strong>Topics:</strong></p>
+<select id="academicTopic">
+<option>Research Methodology</option>
+<option>Paper Writing & Publishing</option>
+<option>Final Year Project Guidance</option>
+<option>Higher Studies Abroad</option>
+</select>
+<button onclick="selectEvent('Academic & Research Seminars', 'academicTopic')">Select Academic & Research Seminars</button>
+</div>
+
+<div class="event-card">
+<h3>🎨 Creative & Design Events</h3>
+<p><strong>Topics:</strong></p>
+<select id="creativeTopic">
+<option>Graphic Design Workshop</option>
+<option>Video Editing</option>
+<option>Animation Basics</option>
+<option>Content Creation</option>
+</select>
+<button onclick="selectEvent('Creative & Design Events', 'creativeTopic')">Select Creative & Design Events</button>
+</div>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
